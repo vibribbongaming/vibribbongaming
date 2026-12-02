@@ -12,6 +12,6 @@
 
 and that *includes* the spinoffs. 🎁🍩
 
-> hi woke yuri party @d9gtier @knightofttime @absolutesapphic
+> hi woke yuri party @tordsdogwaifu @knightofttime @absolutesapphic
 
 <img src="https://github.com/vibribbongaming/vibribbongaming/blob/17e42b76ddafbdeb8326a1c0d12b4576ad64e7ca/decora.webp"></p>
