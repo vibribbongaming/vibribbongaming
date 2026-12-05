@@ -1,6 +1,6 @@
 <img src="https://github.com/vibribbongaming/vibribbongaming/blob/d10c73c6c8ad746603fd9b389b6d98a47e493706/music.gif"></p>
 
-🎉🎵 **Jay** + *he* / she **ヾ(•ω•`)o**  Enby 🪅 *pansexual*
+🎉🎵 **Jay** + *she* / name **ヾ(•ω•`)o**   🪅 
 
 (☆▽☆) i **like vib ribbon** (and *its spinoffs*) + adventure time,**high tides**,*unstable smp* 🌟
 
